@@ -1,15 +1,15 @@
 # CalendarioApp — agenda de eventos con login, CRUD en MySQL vía JDBC
 
 [![CI](https://github.com/NicolasAndresCL/poo-eva4-calendarioapp/actions/workflows/ci.yml/badge.svg)](https://github.com/NicolasAndresCL/poo-eva4-calendarioapp/actions/workflows/ci.yml)
-![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-blue)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.1-blue)
 ![Java](https://img.shields.io/badge/java-21-ED8B00)
 ![JUnit](https://img.shields.io/badge/JUnit-4-25A162)
 ![MariaDB](https://img.shields.io/badge/mariadb-10.6-003545)
 
 | | |
 |---|---|
-| **Versión** | 1.1.0 |
-| **Fecha** | 27 de noviembre de 2026 |
+| **Versión** | 1.1.1 |
+| **Fecha** | 3 de diciembre de 2026 |
 | **Autores** | Tais Montecinos · Rodolfo Prieto · [Nicolás Andrés Cano Leal](#autor) |
 
 **Evaluación 4 (20 %)** de Fundamentos de Programación Orientada a Objetos (IEI-085, Universidad Santo
@@ -252,4 +252,4 @@ Backend Engineer → SRE | Python · Django · Kubernetes · Terraform · CI/CD
 - Portafolio: [nicolasandrescl.github.io](https://nicolasandrescl.github.io/)
 - Correo: [nicolas.cano.leal@gmail.com](mailto:nicolas.cano.leal@gmail.com)
 
-CalendarioApp v1.1.0 · 27 de noviembre de 2026
+CalendarioApp v1.1.1 · 3 de diciembre de 2026
